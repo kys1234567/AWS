@@ -1,3 +1,5 @@
+<img width="1920" height="973" alt="螢幕擷取畫面 2026-12-02 143928" src="https://github.com/user-attachments/assets/43e85a4e-c845-4db0-af97-9e845c58f3bd" />
+<img width="1920" height="972" alt="螢幕擷取畫面 2026-12-02 144516" src="https://github.com/user-attachments/assets/80b0ecd5-94bb-42eb-9263-6eadec168b6b" />
 ![Uploading 螢幕擷取畫面 2026-11-18 150753 (1).png…]()
 
 <img width="1919" height="1079" alt="螢幕擷取畫面 2026-10-28 155027" src="https://github.com/user-attachments/assets/58901362-686b-4cb4-9265-7d1175427c75" />
